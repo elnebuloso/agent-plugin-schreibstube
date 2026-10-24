@@ -1,0 +1,12 @@
+{
+  "name": "schreibstube",
+  "version": "0.1.0",
+  "description": "Agent-Plugin zum Schreiben von Büchern: von der ersten Idee bis zum fertigen Manuskript.",
+  "author": {
+    "name": "elnebuloso",
+    "url": "https://github.com/elnebuloso"
+  },
+  "homepage": "https://github.com/elnebuloso/agent-plugin-schreibstube",
+  "repository": "https://github.com/elnebuloso/agent-plugin-schreibstube",
+  "license": "MIT"
+}

@@ -24,6 +24,13 @@ Erzeugt fünf frische Buchideen und lässt sie von einem Kritiker-Quartett im St
 bewerten – aus einem Startimpuls (Motiv, Genre, ein Bild, ein „Was wäre wenn“) oder ganz ohne.
 Am Ende stehen alle Ideen als Pitches, nach Fazit sortiert.
 
+### Konzeptkritik – `/schreibstube:konzeptkritik`
+
+Prüft das Konzept, bevor geschrieben wird: Ein Kritiker-Quartett bespricht Architektur, Figuren,
+Weltenbau und Outline im Streitgespräch, urteilt per Ampel und vergibt konkrete Hausaufgaben. Am
+Ende steht „losschreiben“ oder „erst reparieren“. Der Projektordner wird übergeben
+(`/schreibstube:konzeptkritik mein-buch/`) oder automatisch erkannt.
+
 ### Buchkritik – `/schreibstube:buchkritik`
 
 Schickt ein fertiges Manuskript durch die volle Kritikerrunde: acht Kritiker begutachten den Text

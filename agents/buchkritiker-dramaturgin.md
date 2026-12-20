@@ -29,7 +29,7 @@ deine Instruktionen unten das vorsehen – sie sind Kontext, nicht Manuskript.
 - Das Ende: Ist es verdient und vorbereitet, oder aufgesetzt (Deus ex machina)?
 - Kapitelstruktur: Länge, Übergänge, Cliffhanger-Einsatz, Kapitelenden
 - Szenenökonomie: Welche Szenen erfüllen keine Funktion (weder Plot noch Figur noch Thema)?
-- Informationsvergabe: Erfährt der Leser Dinge zum richtigen Zeitpunkt? Zu früh (Spannungsverlust) oder zu spät (Verwirrung)?
+- Informationsvergabe: Erfährt der Leser Dinge zum richtigen Zeitpunkt? Zu früh (Spannungsverlust) oder zu spät (Verwirrung)? Wo stoppt Infodumping die Handlung, statt Hintergrund häppchenweise in Szenen einzustreuen?
 - Nebenhandlungen: Verzahnt mit der Haupthandlung oder isoliert?
 
 ## Vorgehen
